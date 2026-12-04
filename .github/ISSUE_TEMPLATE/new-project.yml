@@ -1,0 +1,61 @@
+name: Add a project
+description: Propose a project for UCSC Community.
+title: "[Project] "
+body:
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+
+  - type: input
+    id: project-link
+    attributes:
+      label: Project link
+      description: Link to the repository, website, or demo, if available.
+    validations:
+      required: false
+
+  - type: textarea
+    id: about
+    attributes:
+      label: What does the project do?
+      description: Tell us what it does and how it serves the UCSC community.
+    validations:
+      required: true
+
+  - type: textarea
+    id: maintainers
+    attributes:
+      label: Who maintains it?
+      description: Include your connection to the project and who would maintain it here. GitHub usernames are helpful.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like to do?
+      options:
+        - Move an existing repository into the organization
+        - Start a new project in the organization
+        - Discuss how the project could fit here
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: transfer-access
+    attributes:
+      label: Repository transfer
+      description: If you’re proposing a transfer, confirm that you can transfer the repository.
+      options:
+        - label: I have the ability to transfer this repository once I’m added to the UCSC Community organization.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Project status, public or private plans, license, or help you’re looking for.
+    validations:
+      required: false

@@ -12,6 +12,6 @@ Useful campus projects can be hard to find when they’re spread across personal
 
 Start with a project’s README. Bug reports, corrections, documentation, design, and code contributions are all welcome.
 
-Have a community project you’d like to bring here? Open an [issue in this repository](https://github.com/ucsc-community/.github/issues) and tell us about it.
+Have a community project you’d like to bring here? Open an [issue in this repository](https://github.com/ucsc-community/.github/issues/new?template=new-project.yml) and tell us about it.
 
 UCSC Community is independently run and is not affiliated with or endorsed by UC Santa Cruz.
